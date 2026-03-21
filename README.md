@@ -1,2 +1,3 @@
-# rapid-monitoring-tool-0tey
-Automated issue comment bot repository
+# Rapid Monitoring Tool 0Tey
+
+Automated issue comment bot repository.
